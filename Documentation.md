@@ -1,12 +1,12 @@
 ## Variables
 ```
-taper x fade 12 $ low <br>
+taper x fade 12 $ low
 ```
 
 **Keyword variable 2ndKeyword Value End  Int Indefinifer <br>**
 
 ```
-taper x fade 'Hello World' $ <br>
+taper x fade 'Hello World' $
 ```
 
 <br>
