@@ -4,7 +4,16 @@ Also this was made on windows so it probably won't work on other os's like, Linu
 ## Installing ROT
 Install this by going into your terminal and inputing <br> ``git clone https://github.com/ThePotatoGuyNLTO/Rot-Lanuage.git`` then go to the folder called Rot-Lanuage.
 ## Running a File
-Yah you just drag a file onto the run.bat file or you could run <br>
+Drag you file onto 'run.bat' or use the command <br>
 `./run.bat ./(YOUR_FILE)`
+
+You can also run the 'run.bat' file without dragging by double clicking it.<br>
+It should bring up a Terminal type application. <br> Run a file by putting in
+<br>`>crt (file_name)$`
+<br>`>run` <br>
+So for example if you want to run 'helloworld.rot' you would put
+<br>`>crt helloworld$`
+<br>`>run`
+<br>
 ## Installing the VSCODE extension
 Go to the files and run the install.bat file. Make sure to have git installed
